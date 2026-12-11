@@ -2,8 +2,8 @@
 
 ## Cronicle
 
-- Version: 0.9.146
-- Source: https://github.com/jhuckaby/Cronicle/tree/v0.9.146
+- Version: 0.9.149
+- Source: https://github.com/jhuckaby/Cronicle/tree/v0.9.149
 - Copyright: Joseph Huckaby and contributors
 - License: MIT
 
